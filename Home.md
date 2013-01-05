@@ -7,6 +7,7 @@ plainvm has few key components. There're end points and entry host. The end poin
 ##Advantages of plainvm
 plainvm is modern way of using your virtualizaion platform over the Internet. You can run plainvm on any device which supports HTML5 and WebSocket. You can even use your mobile device to access your virtualization infrastructure.
 Sample advantages of plainvm are:
+
 1. Web interface accessible from everywhere.
 2. Real-time communication between the Client and the Entry host.
 3. Duplex communication channel between the Client and the Entry host.
