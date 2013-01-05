@@ -11,7 +11,7 @@ plainvm is a single page rich internet application (RIA). It's home screen can b
 
 The digits bellow corresponds to the digits which are located on the image above:
 
-1. Screenshot of the selected machine if available
+1. Screenshot of the selected machine if available. When the machine is started and Guacamole is installed and configured properly by clicking on the screenshot remote access to the machine's desktop will be opened in the current window. When double click on the screenshot - remote access will be opened in new browser window.
 2. Properties of the selected machine
 3. Host name of the End point where the virtual machine is located
 4. Buttons for control over the machine (from left hand side to right hand side):
