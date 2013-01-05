@@ -4,6 +4,15 @@ plainvm allows you to control multiple virtual machines which are distributed am
 ##How does it work?
 plainvm has few key components. There're end points and entry host. The end points are the hosts where the virtual machines are actually located. The entry host is the machine which is used for accepting the clients and providing the machines hosted in the end points. In the simplest case the end point and the entry host could be the same machine. That's the case in which a single host with virtual machines is used. The communication between the client and the entry host is done with the websocket protocol. plainvm has build-in web server so there are no extra dependencies. The communication between the end points and the entry host is established through tcp sockets.
 
+##Advantages of plainvm
+plainvm is modern way of using your virtualizaion platform over the Internet. You can run plainvm on any device which supports HTML5 and WebSocket. You can even use your mobile device to access your virtualization infrastructure.
+Sample advantages of plainvm are:
+1. Web interface accessible from everywhere.
+2. Real-time communication between the Client and the Entry host.
+3. Duplex communication channel between the Client and the Entry host.
+4. The client uses pure HTML5 without any plugins.
+5. Concurrent use of the infrastructure between many clients.
+
 ##Quick user guide
 plainvm is a single page rich internet application (RIA). It's home screen can be seen bellow:
 
