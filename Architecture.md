@@ -19,6 +19,6 @@ When the Entry host is being started it reads all associated with it End points 
 
 When the Client connects to the Entry host the Entry host provides all required resources which are permitted for the client (html, css, javascript files, etc.) and establishes a websocket session with the Entry host. The HTTP server can provide only files which are listed in a hash map located in the Entry host. Through the websocket session all updates on any virtual machine on any host are pushed to each clients which have established websocket connection with the Entry host.
 
-As you see from the diagram there's also a direct RDP session between the client and any of the End points. This is optional and only happens when there are all dependencies installed for remote control of the virtual machines and the client requests a connection.
+As you see from the diagram there's also a direct RDP session between the client and any of the End points. It's not exactly RDP, it stands only for clarity, the actual protocol is guacamole. This is optional and only happens when there are all dependencies installed for remote control of the virtual machines and the client requests a connection.
 
 There's direct access to the End point because of performance considerations.
