@@ -5,9 +5,11 @@ In this section I'll describe in short the configuration file's location and the
 ##Configuration files
 
 The extension of the configuration files is `*.conf`. There are three configuration files:
+
 1. `endpoint-config.conf`
 2. `entryhost-config.conf`
 3. `endpoints.conf`
+
 The configuration files can be located in a relative to the `main.pl` file directory `conf/.*conf` or at `/etc/plainvm/*.conf`.
 First plainvm reads the relative directory if it don't find any configuration files there, it reads them from the `/etc/plainvm` directory. If no configuration files are found then the program exits with an error message.
 
