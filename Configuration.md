@@ -34,6 +34,7 @@ Default:
 In this sub-section I'll describe the configuration properties of the Entry host.
 
 * `HTTP_PORT` - port on which should be started the web server. Default value `5001`.
+* `ADDRESS` - an address on which the entry host should listen for client connections. Default value `0.0.0.0`.
 * `ENDPOINT_PORT` - port on which the entry host should connect to the end points. Default value `5000`.
 * `POLL_INTERVAL` - an interval on which the entry host should poll the end points for updates. Default value `1`.
 * `SCREENSHOT_POLL_INTERVAL` - an interval on which the entry host should poll the end points for updates of the VM's screenshots. Default value `1`.
@@ -41,6 +42,7 @@ In this sub-section I'll describe the configuration properties of the Entry host
 Default:
 
     HTTP_PORT                 =       5001
+    ADDRESS                   =       0.0.0.0
     ENDPOINT_PORT             =       5000
     POLL_INTERVAL             =       1
     SCREENSHOT_POLL_INTERVAL  =       1 
