@@ -1,0 +1,53 @@
+#Configuration
+
+In this section I'll describe in short the configuration file's location and the properties of both the End point and the Entry host which can be configured.
+
+##Configuration files
+
+The extension of the configuration files is `*.conf`. There are three configuration files:
+1. `endpoint-config.conf`
+2. `entryhost-config.conf`
+3. `endpoints.conf`
+The configuration files can be located in a relative to the `main.pl` file directory `conf/.*conf` or at `/etc/plainvm/*.conf`.
+First plainvm reads the relative directory if it don't find any configuration files there, it reads them from the `/etc/plainvm` directory. If no configuration files are found then the program exits with an error message.
+
+##End point
+
+The End point has few properties which can be configured. They are as follows:
+
+* `PORT` - a port on which the end point should listen for connections. Default value `5000`.
+* `ADDRESS` - an address on which the end point should listen. Default value `0.0.0.0`.
+* `SCREENSHOT_UPDATE_INTERVAL` - an interval on which the end point should make screenshots of it's virtual machines. Default value `2`.
+* `UPDATE_INTERVAL` - an interval on which the end point should check for updated virtual machines. Default value `1`.
+
+Default:
+
+    PORT                        =     5000
+    ADDRESS                     =     0.0.0.0
+    SCREENSHOT_UPDATE_INTERVAL  =     2
+    UPDATE_INTERVAL             =     1
+
+##Entry host
+
+In this sub-section I'll describe the configuration properties of the Entry host.
+
+* `HTTP_PORT` - port on which should be started the web server. Default value `5001`.
+* `ENDPOINT_PORT` - port on which the entry host should connect to the end points. Default value `5000`.
+* `POLL_INTERVAL` - an interval on which the entry host should poll the end points for updates. Default value `1`.
+* `SCREENSHOT_POLL_INTERVAL` - an interval on which the entry host should poll the end points for updates of the VM's screenshots. Default value `1`.
+
+Default:
+
+    HTTP_PORT                 =       5001
+    ENDPOINT_PORT             =       5000
+    POLL_INTERVAL             =       1
+    SCREENSHOT_POLL_INTERVAL  =       1 
+
+The entry host has one more configuration file. It's name is `endpoints.conf`. It contains all end points associated with the current entry host.
+
+It's value is comma separated list of values of the host names of the end points plus optional port.
+
+Example:
+    `192.168.1.201:4444,192.168.1.206,192.168.1.208:5566`
+
+If a port is not provided then the default one, configured in `entryhost-config.conf`, will be used.
