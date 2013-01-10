@@ -27,7 +27,7 @@ There's direct access to the End point because of performance considerations.
 
 For data serialization the communication protocol uses JSON.
 
-#####Client-Entry Host
+#####Client <-> Entry Host
 
 All messages used for communication in plainvm has the following format:
 
@@ -51,7 +51,7 @@ Request types for management over the VMs are:
 
 As you see all messages with types in 4 and 5 aims control over the VMs on the End points. They are just transmitted to the End point.
 
-#####Entry Host - End Point
+#####Entry Host <-> End Point
 
 For that communication is used message with the same format as above. It's simplified and has the following attributes types:
 
