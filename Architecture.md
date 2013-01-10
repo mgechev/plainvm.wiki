@@ -22,3 +22,40 @@ When the Client connects to the Entry host the Entry host provides all required 
 As you see from the diagram there's also a direct RDP session between the client and any of the End points. It's not exactly RDP, it stands only for clarity, the actual protocol is guacamole. This is optional and only happens when there are all dependencies installed for remote control of the virtual machines and the client requests a connection.
 
 There's direct access to the End point because of performance considerations.
+
+####Communication protocol
+
+For data serialization the communication protocol use JSON.
+
+#####Client-Entry Host
+
+All messages transmitted between the Client and the Entry host aiming to control VMs on an End point are in the following format:
+
+    {
+        "type": "type of the message",
+        "data": "data to be transmitted", //optional
+        "action": "action to be performed" //optional
+    }
+
+Request types for management over the VMs are:
+
+1. system-update - sends update to the client
+2. system-screenshot-update - sends screenshot updates to the client
+3. system-startup-init - initializes the client (client connect for first time)
+4. change-vm-state, with action attribute - used for control over the VMs on the End points
+   * start
+   * poweroff
+   * shutdown
+5. machine-edited, with data attribute - used for control over the VMs on the End points
+   * updated serialized VM
+
+As you see all messages with types in 4 and 5 aims control over the VMs on the End points. They are just transmitted to the End point.
+
+#####Entry Host - End Point
+
+For that communication is used message with the same format as above. It's simplified and has the following attributes types:
+
+1. update, request/response for update by the Entry Host
+2. screenshot-update, request/response for screenshot update by the Entry Host
+
+All responses have data attribute with the data provided by the End point.
