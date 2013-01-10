@@ -25,11 +25,11 @@ There's direct access to the End point because of performance considerations.
 
 ####Communication protocol
 
-For data serialization the communication protocol use JSON.
+For data serialization the communication protocol uses JSON.
 
 #####Client-Entry Host
 
-All messages transmitted between the Client and the Entry host aiming to control VMs on an End point are in the following format:
+All messages used for communication in plainvm has the following format:
 
     {
         "type": "type of the message",
@@ -42,11 +42,11 @@ Request types for management over the VMs are:
 1. system-update - sends update to the client
 2. system-screenshot-update - sends screenshot updates to the client
 3. system-startup-init - initializes the client (client connect for first time)
-4. change-vm-state, with action attribute - used for control over the VMs on the End points
+4. change-vm-state, with action property - used for control over the VMs on the End points
    * start
    * poweroff
    * shutdown
-5. machine-edited, with data attribute - used for control over the VMs on the End points
+5. machine-edited, with data property - used for control over the VMs on the End points
    * updated serialized VM
 
 As you see all messages with types in 4 and 5 aims control over the VMs on the End points. They are just transmitted to the End point.
@@ -56,6 +56,8 @@ As you see all messages with types in 4 and 5 aims control over the VMs on the E
 For that communication is used message with the same format as above. It's simplified and has the following attributes types:
 
 1. update, request/response for update by the Entry Host
+    * data property if it's a response
 2. screenshot-update, request/response for screenshot update by the Entry Host
+    * data property if it's a response
 
 All responses have data attribute with the data provided by the End point.
