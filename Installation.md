@@ -13,7 +13,7 @@ These modules can be installed using `cpan`:
     cpan Image::Imlib2
     cpan HTTP
 
-For installing Image::Imlib2 you may first need to install imlib2. It's located in `libimlib2` and `libimlib2-dev` packages for Ubuntu and `imlib2`, `imlib2-devel` for Fedora.
+For installing `Image::Imlib2` you may first need to install `imlib2`. It's located in `libimlib2` and `libimlib2-dev` packages for Ubuntu and `imlib2`, `imlib2-devel` for Fedora.
 After that make sure that `plainvm/endpoint/src/main.pl` and `plainvm/entryhost/src/main.pl` are executable. 
 
     chmod +x plainvm/entryhost/src/main.pl
