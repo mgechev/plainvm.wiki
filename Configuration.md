@@ -38,6 +38,7 @@ In this sub-section I'll describe the configuration properties of the Entry host
 * `ENDPOINT_PORT` - port on which the entry host should connect to the end points. Default value `5000`.
 * `POLL_INTERVAL` - an interval on which the entry host should poll the end points for updates. Default value `1`.
 * `SCREENSHOT_POLL_INTERVAL` - an interval on which the entry host should poll the end points for updates of the VM's screenshots. Default value `1`.
+* `REQUEST_TIMEOUT` - the amount of seconds which the entry host will wait until send error response to the client if the end point haven't returned any response (only for `need-response` requests)
 
 Default:
 
@@ -46,6 +47,7 @@ Default:
     ENDPOINT_PORT             =       5000
     POLL_INTERVAL             =       1
     SCREENSHOT_POLL_INTERVAL  =       1 
+    REQUEST_TIMEOUT           =       30
 
 The entry host has one more configuration file. It's name is `endpoints.conf`. It contains all end points associated with the current entry host.
 
