@@ -22,7 +22,10 @@ After that make sure that `plainvm/endpoint/src/main.pl` and `plainvm/entryhost/
 By running `endpoint/src/main.pl` you'll start the End point. After that run `entryhost/src/main.pl` to start the Entry host. If the connection between both is not established successfully check the configucarion files (located at `endpoint/conf` and `entryhost/conf`).
 If you want to use plainvm with many End point instances just start the End point on all of them and insert their host names into `entryhost/config/endpoints.conf`.
 
-If you want to start the remote desktop access to the virtual machines you need some extra work. If you use VirtualBox for virtualization platform you must install VirtualBox's extension pack for your version of VirtualBox. After you're done with this you need [Guacamole](http://guac-dev.org/). For integration with plainvm you can use the dirty patch of Guacamole's JavaScript files. In `/etc/guacamole/user-mapping.xml` enter all hosts for which you need remote access. For user name enter the VM's id, the password field leave empty.
+If you want to start the remote desktop access to the virtual machines you need some extra work. If you use VirtualBox for virtualization platform you must install VirtualBox's extension pack for your version of VirtualBox. After you're done with this you need [Guacamole](http://guac-dev.org/). For integration with plainvm you can use the dirty patch of Guacamole's JavaScript files. In `/etc/guacamole/user-mapping.xml` enter all hosts for which you need remote access. For user name enter the VM's id, the password field leave empty. If you want to use plainvm for creating this mapping you should make the user mapping file writable by the user by which plainvm is started:
+
+    chmod +w /etc/guacamole/user-mapping.xml
+
 Here is a sample file:
 
     <user-mapping>

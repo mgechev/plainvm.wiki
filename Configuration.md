@@ -21,6 +21,9 @@ The End point has few properties which can be configured. They are as follows:
 * `ADDRESS` - an address on which the end point should listen. Default value `0.0.0.0`.
 * `SCREENSHOT_UPDATE_INTERVAL` - an interval on which the end point should make screenshots of it's virtual machines. Default value `2`.
 * `UPDATE_INTERVAL` - an interval on which the end point should check for updated virtual machines. Default value `1`.
+* `ISO_DIR` - directory where will be saved the ISO files which are uploaded during the installation.
+* `GUACAMOLE_USERS` - directory where is located the Guacamole's user mapping file.
+* `VMS_LOCATION` - directory where will be located the hard drives of the machines created during the installation process.
 
 Default:
 
@@ -28,6 +31,9 @@ Default:
     ADDRESS                     =     0.0.0.0
     SCREENSHOT_UPDATE_INTERVAL  =     2
     UPDATE_INTERVAL             =     1
+    ISO_DIR                     =     /home/user/Downloads
+    GUACAMOLE_USERS             =     /etc/guacamole/user-mapping.xml
+    VMS_LOCATION                =     /home/user/VirtualBox VMs
 
 ##Entry host
 

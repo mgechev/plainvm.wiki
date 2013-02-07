@@ -1,5 +1,5 @@
 ##What is plainvm?
-plainvm allows you to control multiple virtual machines which are distributed among many hosts. The only thing you need is plainvm installed and browser which supports HTML5. For the virtualization you can use any platform (currently only Virtualbox is supported). Everything is done real-time through the websocket protocol so multiple clients can access the environment simultaneously. If all dependencies of plainvm are installed the client can establish direct access to any virtual machine and control its' desktop. As the project is in it's first release there are some limitations which can be found in the next sections. plainvm is distributed under the terms of the GPL 3.0
+plainvm allows you to control and create multiple virtual machines which are distributed among many hosts. The only thing you need is plainvm installed and browser which supports HTML5. For the virtualization you can use any platform (currently only Virtualbox is supported). Everything is done real-time through the websocket protocol so multiple clients can access the environment simultaneously. If all dependencies of plainvm are installed the client can establish direct access to any virtual machine and control its' desktop. As the project is in it's second release there are some limitations which can be found in the next sections. plainvm is distributed under the terms of the GPL 3.0
 
 ##How does it work?
 plainvm has few key components. There're end points and entry host. The end points are the hosts where the virtual machines are actually located. The entry host is the machine which is used for accepting the clients and providing the machines hosted in the end points. In the simplest case the end point and the entry host could be the same machine. That's the case in which a single host with virtual machines is used. The communication between the client and the entry host is done with the websocket protocol. plainvm has build-in web server so there are no extra dependencies. The communication between the end points and the entry host is established through tcp sockets.
@@ -32,5 +32,7 @@ The digits bellow corresponds to the digits which are located on the image above
 5. Name of the virtual machine in left and it's operating system in right.
 6. Icon of the machine which depends on the operating system of the virtual machine. When the virtual machine is running there's a blue shadow around the icon.
 7. Tab which contains statistics about the virtual machines (screenshot with the statistics tab can be seen bellow).
+8. Tab which contains an installation wizard. Using it in two steps you can create new virtual machine.
 
 ![Statistics screen](http://plainvm.mgechev.com/images/statistics.png)
+![Wizard screen](http://plainvm.mgechev.com/images/wizard.png)
